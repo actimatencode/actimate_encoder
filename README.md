@@ -1,6 +1,6 @@
 ActiMates Overscan Video Steganography
 
-  
+  This recreation of old technology was created by Deathlycoffee Studios.
 
 Hide and extract text messages or binary files inside digital video using the 1997 Microsoft ActiMates horizontal-overscan VHS barcode architecture—rebuilt for modern codecs with multi-frame soft-decision error recovery, authenticated encryption, and a camouflaged Stealth mode.
 
